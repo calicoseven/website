@@ -61,6 +61,12 @@
   footer{border-top:1px solid var(--rule);padding:36px 0 56px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;color:var(--muted);font-size:13px}
   footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
   footer a:hover{border-color:var(--ink)}
+  footer{align-items:center}
+  footer a.toplink{border:0;display:block;line-height:0;border-radius:50%;transition:transform .25s ease}
+  footer a.toplink:hover{transform:scale(1.12)}
+  footer a.toplink:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}footer a.toplink{transition:none}footer a.toplink:hover{transform:none}}
   @media (max-width:720px){
     .wrap{padding:0 22px}
     header{padding:52px 0 44px}
@@ -154,7 +160,7 @@
 
   <footer>
     <div>© 2026 Calico Seven LLC</div>
-    <div><a href="#contact">Contact</a></div>
+    <div><a class="toplink" href="#" aria-label="Back to top"><img src="favicon.svg?v=2" alt="" width="30" height="30"></a></div>
   </footer>
 </div>
 <script>
